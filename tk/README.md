@@ -32,7 +32,7 @@ bash ./make_app.sh
 
 ## Fresh clone notes
 
-Clone with submodules so the nested `DirectOutput` and `libdof` repositories are present:
+Clone with submodules so the nested `libdof` repository is present:
 
 ```bash
 git clone --recurse-submodules <repo-url>

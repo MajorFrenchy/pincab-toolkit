@@ -19,3 +19,6 @@ tools/.diff_baseline.sha256
 # Local archives and backups
 backups/
 Pinball toolkit.zip
+
+# Excluded embedded upstreams
+DirectOutput/

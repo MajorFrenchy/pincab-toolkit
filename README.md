@@ -115,7 +115,7 @@ The original Windows app appears to include additional utilities. This port focu
 
 ## Clone
 
-This repository includes `DirectOutput` and `libdof` as nested Git repositories.
+This repository includes `libdof` as a nested Git repository.
 Clone with submodules so all source is present:
 
 ```bash

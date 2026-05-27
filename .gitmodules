@@ -1,6 +1,3 @@
-[submodule "DirectOutput"]
-	path = DirectOutput
-	url = https://github.com/DirectOutput/DirectOutput.git
 [submodule "libdof"]
 	path = libdof
 	url = https://github.com/jsm174/libdof.git
