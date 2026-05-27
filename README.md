@@ -112,12 +112,3 @@ chmod +x make_app.sh
 ## Scope
 
 The original Windows app appears to include additional utilities. This port focuses on the bundled setup, detection, and firmware flashing workflows available in this repository.
-
-## Clone
-
-This repository includes `libdof` as a nested Git repository.
-Clone with submodules so all source is present:
-
-```bash
-git clone --recurse-submodules <repo-url>
-```

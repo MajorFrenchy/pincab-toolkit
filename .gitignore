@@ -22,3 +22,4 @@ Pinball toolkit.zip
 
 # Excluded embedded upstreams
 DirectOutput/
+libdof/

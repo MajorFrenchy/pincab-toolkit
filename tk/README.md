@@ -32,10 +32,10 @@ bash ./make_app.sh
 
 ## Fresh clone notes
 
-Clone with submodules so the nested `libdof` repository is present:
+Clone the repository normally:
 
 ```bash
-git clone --recurse-submodules <repo-url>
+git clone <repo-url>
 cd pincab-toolkit
 ```
 
