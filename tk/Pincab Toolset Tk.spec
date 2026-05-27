@@ -1,11 +1,24 @@
 # -*- mode: python ; coding: utf-8 -*-
 
+from pathlib import Path
+
+
+ROOT_DIR = Path(SPEC).resolve().parent
+PROJECT_DIR = ROOT_DIR.parent
+PICO_UF2_PATH = PROJECT_DIR / "firmwares" / "pico" / "PinscapePico-pico.uf2"
+
+datas = [
+    (str(PROJECT_DIR / "assets"), "assets"),
+    (str(PROJECT_DIR / "firmwares"), "firmwares"),
+]
+if PICO_UF2_PATH.is_file():
+    datas.append((str(PICO_UF2_PATH), "firmwares/pico"))
 
 a = Analysis(
-    ['/home/mf/Pincab toolset/tk/pincab_toolset_tk.py'],
+    [str(ROOT_DIR / 'pincab_toolset_tk.py')],
     pathex=[],
     binaries=[],
-    datas=[('/home/mf/Pincab toolset/tk/../assets', 'assets'), ('/home/mf/Pincab toolset/tk/../firmwares', 'firmwares'), ('/home/mf/Downloads/PinscapePico-v1.0.1-20260120/PinscapePico-pico.uf2', 'firmwares/pico')],
+    datas=datas,
     hiddenimports=[],
     hookspath=[],
     hooksconfig={},
@@ -32,7 +45,7 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=['/home/mf/Pincab toolset/assets/AledCabMaker.png'],
+    icon=[str(PROJECT_DIR / 'assets' / 'AledCabMaker.png')],
 )
 coll = COLLECT(
     exe,

@@ -3222,11 +3222,13 @@ class PicoTab(BaseTab):
     _pyusb_attempted = False
     _vendor_token = 0x4D500001
     LOCAL_CONFIG_PATH = Path(__file__).resolve().parents[1] / "pico.config"
-    PINSCAPE_PICO_RELEASE_DIR = Path("/home/mf/Downloads/PinscapePico-v1.0.1-20260120")
-    CONFIG_TEMPLATES_DIR = PINSCAPE_PICO_RELEASE_DIR / "ConfigTemplates"
+    PROJECT_ROOT = Path(__file__).resolve().parents[2]
+    BUNDLED_FIRMWARES_DIR = _BUNDLE_ROOT / "firmwares"
+    BUNDLED_PICO_DIR = BUNDLED_FIRMWARES_DIR / "pico"
+    CONFIG_TEMPLATES_DIR = PROJECT_ROOT
     GENERIC_TEMPLATE_PATH = CONFIG_TEMPLATES_DIR / "Starter.json"
     STARTER_TEMPLATE_PATH = GENERIC_TEMPLATE_PATH
-    DOWNLOADED_PICO_UF2_PATH = PINSCAPE_PICO_RELEASE_DIR / "PinscapePico-pico.uf2"
+    DOWNLOADED_PICO_UF2_PATH = BUNDLED_PICO_DIR / "PinscapePico-pico.uf2"
     BUNDLED_PICO_UF2_NAME = "PinscapePico-pico.uf2"
 
     def __init__(self, master, app, **kwargs):
@@ -7716,7 +7718,7 @@ class SainsmartTab(BaseTab):
 
 class CabinetConfiguratorTab(BaseTab):
     title = "Cabinet Configurator"
-    DEFAULT_CONFIG_DIR = Path("/home/mf/.local/share/VPinballX/10.8/directoutputconfig")
+    DEFAULT_CONFIG_DIR = Path.home() / ".local" / "share" / "VPinballX" / "10.8" / "directoutputconfig"
     DOCS_URL = "https://directoutput.github.io/DirectOutput/"
     CONFIG_URL = "https://configtool.vpuniverse.com/"
 
