@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "port_count": 73,
+  "pulse_ms": 250,
+  "input_assignments": {
+    "1": "Left Flipper"
+  },
+  "output_assignments": {
+    "40": "Strobe/Flasher"
+  }
+}

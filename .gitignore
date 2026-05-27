@@ -1,0 +1,21 @@
+.DS_Store
+
+# Python caches and local environments
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.venv/
+
+# Local build outputs
+build/
+dist/
+tk/build/
+tk/dist/
+
+# Local runtime state
+tk/.window_state.json
+tools/.diff_baseline.sha256
+
+# Local archives and backups
+backups/
+Pinball toolkit.zip

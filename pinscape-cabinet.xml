@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Cabinet xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>MF Pico Cabinet</Name>
+  <OutputControllers>
+    <PinscapePico>
+      <Name>PinscapePico 01</Name>
+      <Number>1</Number>
+      <NumberOfOutputs>128</NumberOfOutputs>
+      <MinCommandIntervalMs>1</MinCommandIntervalMs>
+    </PinscapePico>
+  </OutputControllers>
+  <Toys>
+  </Toys>
+</Cabinet>

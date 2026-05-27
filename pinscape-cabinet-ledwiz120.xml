@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Cabinet xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>MF Pico Cabinet</Name>
+  <OutputControllers>
+    <PinscapePico>
+      <Name>PinscapePico 01</Name>
+      <Number>1</Number>
+      <NumberOfOutputs>4</NumberOfOutputs>
+      <MinCommandIntervalMs>1</MinCommandIntervalMs>
+      <Outputs>
+        <PinscapePicoOutput>
+          <Name>Output 1</Name>
+          <OutputNumber>1</OutputNumber>
+        </PinscapePicoOutput>
+        <PinscapePicoOutput>
+          <Name>Output 2</Name>
+          <OutputNumber>2</OutputNumber>
+        </PinscapePicoOutput>
+        <PinscapePicoOutput>
+          <Name>Output 3</Name>
+          <OutputNumber>3</OutputNumber>
+        </PinscapePicoOutput>
+        <PinscapePicoOutput>
+          <Name>Output 4</Name>
+          <OutputNumber>4</OutputNumber>
+        </PinscapePicoOutput>
+      </Outputs>
+    </PinscapePico>
+  </OutputControllers>
+  <Toys>
+    <LedWizEquivalent>
+      <Name>PinscapePico 01 Equivalent</Name>
+      <Outputs>
+        <LedWizEquivalentOutput>
+          <OutputName>Output 1</OutputName>
+          <LedWizEquivalentOutputNumber>1</LedWizEquivalentOutputNumber>
+        </LedWizEquivalentOutput>
+        <LedWizEquivalentOutput>
+          <OutputName>Output 2</OutputName>
+          <LedWizEquivalentOutputNumber>2</LedWizEquivalentOutputNumber>
+        </LedWizEquivalentOutput>
+        <LedWizEquivalentOutput>
+          <OutputName>Output 3</OutputName>
+          <LedWizEquivalentOutputNumber>3</LedWizEquivalentOutputNumber>
+        </LedWizEquivalentOutput>
+        <LedWizEquivalentOutput>
+          <OutputName>Output 4</OutputName>
+          <LedWizEquivalentOutputNumber>4</LedWizEquivalentOutputNumber>
+        </LedWizEquivalentOutput>
+      </Outputs>
+      <LedWizNumber>120</LedWizNumber>
+    </LedWizEquivalent>
+  </Toys>
+</Cabinet>

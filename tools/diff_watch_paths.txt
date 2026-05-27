@@ -1,0 +1,9 @@
+# Manual watch list for non-git and deployed artifacts
+/Users/MF/Documents/Playground/VPinFE-MacOS/vpinball/external/macos-arm64/Release/libdof/libdof/src/cab/out/pspico/PinscapePico.cpp
+/Users/MF/Documents/Playground/VPinFE-MacOS/vpinball/external/macos-arm64/Release/libdof/libdof/src/cab/out/pspico/PinscapePicoAutoConfigurator.cpp
+/Applications/VPinballX_BGFX.app/Contents/Resources/plugins/dof/plugin-dof.dylib
+/Applications/VPinballX_BGFX.app/Contents/Frameworks/libdof.0.4.5.dylib
+# Kept for your request wording; currently does not exist on disk
+/Users/MF/Documents/Playground/VPinFE-MacOS/vpinball/external/macos-arm64/Release/libdof/libdof/src/cab/out/pspico/PinscapePico.csd
+/Users/MF/Documents/Playground/Cab Maker/dist/VPinballX_BGFX_DEV.app/Contents/Resources/plugins/dof/plugin-dof.dylib
+/Users/MF/Documents/Playground/Cab Maker/dist/VPinballX_BGFX_DEV.app/Contents/Frameworks/libdof.0.4.5.dylib

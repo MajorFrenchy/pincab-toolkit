@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Cabinet xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Name>VirtuaTilt Pico</Name>
+  <OutputControllers>
+    <PinscapePico>
+      <Name>PinscapePico 01</Name>
+      <Number>1</Number>
+      <NumberOfOutputs>4</NumberOfOutputs>
+      <MinCommandIntervalMs>1</MinCommandIntervalMs>
+      <Outputs>
+        <PinscapePicoOutput>
+          <Name>Combo1 (ID 1001)</Name>
+          <OutputNumber>1</OutputNumber>
+        </PinscapePicoOutput>
+        <PinscapePicoOutput>
+          <Name>Toy ID 15</Name>
+          <OutputNumber>2</OutputNumber>
+        </PinscapePicoOutput>
+        <PinscapePicoOutput>
+          <Name>Toy ID 8</Name>
+          <OutputNumber>3</OutputNumber>
+        </PinscapePicoOutput>
+        <PinscapePicoOutput>
+          <Name>Toy ID 9</Name>
+          <OutputNumber>4</OutputNumber>
+        </PinscapePicoOutput>
+      </Outputs>
+    </PinscapePico>
+  </OutputControllers>
+  <Toys>
+    <LedWizEquivalent>
+      <Name>PinscapePico 01 Equivalent</Name>
+      <Outputs>
+        <LedWizEquivalentOutput>
+          <OutputName>Combo1 (ID 1001)</OutputName>
+          <LedWizEquivalentOutputNumber>1</LedWizEquivalentOutputNumber>
+        </LedWizEquivalentOutput>
+        <LedWizEquivalentOutput>
+          <OutputName>Toy ID 15</OutputName>
+          <LedWizEquivalentOutputNumber>2</LedWizEquivalentOutputNumber>
+        </LedWizEquivalentOutput>
+        <LedWizEquivalentOutput>
+          <OutputName>Toy ID 8</OutputName>
+          <LedWizEquivalentOutputNumber>3</LedWizEquivalentOutputNumber>
+        </LedWizEquivalentOutput>
+        <LedWizEquivalentOutput>
+          <OutputName>Toy ID 9</OutputName>
+          <LedWizEquivalentOutputNumber>4</LedWizEquivalentOutputNumber>
+        </LedWizEquivalentOutput>
+      </Outputs>
+      <LedWizNumber>120</LedWizNumber>
+    </LedWizEquivalent>
+  </Toys>
+</Cabinet>
