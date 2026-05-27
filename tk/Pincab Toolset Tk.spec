@@ -15,7 +15,7 @@ if PICO_UF2_PATH.is_file():
     datas.append((str(PICO_UF2_PATH), "firmwares/pico"))
 
 a = Analysis(
-    [str(ROOT_DIR / 'pincab_toolset_tk.py')],
+    [str(ROOT_DIR / "pincab_toolset_tk.py")],
     pathex=[],
     binaries=[],
     datas=datas,
@@ -45,7 +45,7 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=[str(PROJECT_DIR / 'assets' / 'AledCabMaker.png')],
+    icon=[str(PROJECT_DIR / "assets" / "AledCabMaker.png")],
 )
 coll = COLLECT(
     exe,

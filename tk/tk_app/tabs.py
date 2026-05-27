@@ -18,6 +18,8 @@ from pathlib import Path
 from tkinter import filedialog, messagebox, ttk
 from array import array
 
+_BUNDLE_ROOT = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parents[2]))
+
 from .utils import (
     TEENSY_DIR,
     WEMOS_DIR,

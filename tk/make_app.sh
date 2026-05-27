@@ -19,6 +19,12 @@ if ! "$PYTHON_BIN" -c "import PyInstaller" >/dev/null 2>&1; then
   exit 1
 fi
 
+if ! "$PYTHON_BIN" -c "import tkinter" >/dev/null 2>&1; then
+  echo "tkinter is not available for $PYTHON_BIN."
+  echo "Install the OS Tk package first, for example on Ubuntu: sudo apt install -y python3-tk"
+  exit 1
+fi
+
 rm -rf "$ROOT_DIR/build/Pincab Toolset Tk" "$ROOT_DIR/dist/Pincab Toolset Tk"
 PYINSTALLER_CMD=(
   "$PYTHON_BIN" -m PyInstaller

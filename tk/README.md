@@ -41,9 +41,10 @@ cd pincab-toolkit
 
 Build requirements:
 
-- Python 3 with Tk support
+- Python 3 with Tk support (`python3-tk` on Ubuntu/Debian)
 - `pyinstaller`
 - Linux: `lsusb` from `usbutils` for USB scans
+- Linux runtime libraries for the packaged app: `libx11-6`, `libxft2`, `libxss1`, `libfontconfig1`, `libxcb1`
 
 Example setup:
 
@@ -53,6 +54,13 @@ python3 -m venv .venv
 python3 -m pip install --upgrade pip pyinstaller
 cd tk
 bash ./make_app.sh
+```
+
+Example runtime dependency install on Ubuntu:
+
+```bash
+sudo apt update
+sudo apt install -y python3-tk libx11-6 libxft2 libxss1 libfontconfig1 libxcb1 usbutils
 ```
 
 The Tk build bundles `assets/` and `firmwares/` from the repository. The optional
